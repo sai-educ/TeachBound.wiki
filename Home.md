@@ -12,7 +12,7 @@ This guide will help you get up and running with the Teach Bound digital whitebo
 
 The easiest way to start using Teach Bound is by visiting the live demo, which is always available and 100% free to use.
 
-* **Live Demo**: [https://teachbound.com](https://teachbound.com)
+* **Live**: [https://teachbound.com](https://teachbound.com)
 
 ### Run Locally
 
